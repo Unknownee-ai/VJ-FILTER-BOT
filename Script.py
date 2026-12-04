@@ -27,13 +27,24 @@ class script(object):
 
     CLONE_ABOUT_TXT = """<b><blockquote>⍟───[ ᴍʏ ᴀʙᴏᴜᴛ ]───⍟</blockquote>
     
-‣ ᴍʏ ɴᴀᴍᴇ : {}
-‣ ᴍʏ ʙᴇsᴛ ғʀɪᴇɴᴅ : <a href='tg://settings'>ᴛʜɪs ᴘᴇʀsᴏɴ</a> 
-‣ ᴄʟᴏɴᴇᴅ ғʀᴏᴍ : <a href=https://t.me/{}>{}</a>
-‣ ʟɪʙʀᴀʀʏ : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a> 
-‣ ʟᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>ᴘʏᴛʜᴏɴ 3</a> 
-‣ ᴅᴀᴛᴀ ʙᴀsᴇ : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏ ᴅʙ</a> 
-‣ ʙᴜɪʟᴅ sᴛᴀᴛᴜs : ᴠ2.7.1 [sᴛᴀʙʟᴇ]></b>"""
+    ABOUT_TXT = """<b><blockquote>✨ ───[ ᴀʙᴏᴜᴛ ᴍᴇ ]─── ✨</blockquote>
+
+╭─────〔 🤖 ɪɴғᴏ 〕─────╮
+│
+├ 🤖 <b>ɴᴀᴍᴇ</b> : <a href=https://t.me/{}>{}</a>
+├ 👑 <b>ᴏᴡɴᴇʀ</b> : <a href={}>ᴏᴡɴᴇʀ</a>
+├ 📚 <b>ʟɪʙʀᴀʀʏ</b> : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a>
+├ 🐍 <b>ʟᴀɴɢᴜᴀɢᴇ</b> : <a href='https://www.python.org/'>ᴘʏᴛʜᴏɴ 3</a>
+├ 🗄️ <b>ᴅᴀᴛᴀʙᴀsᴇ</b> : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏᴅʙ</a>
+├ ⚡ <b>sᴛᴀᴛᴜs</b> : ᴠ2.7.1 [sᴛᴀʙʟᴇ]
+╰─────〔 🚀 sᴘᴇᴇᴅ 〕─────╯
+
+<blockquote>💡 <b>ᴡʜᴀᴛ ɪ ᴄᴀɴ ᴅᴏ</b>
+› 🔍 ɪɴsᴛᴀɴᴛ ғɪʟᴇ sᴇᴀʀᴄʜ
+› 📥 ғᴀsᴛ ᴅᴇʟɪᴠᴇʀʏ
+› 🛡️ sᴇᴄᴜʀᴇ & ʀᴇʟɪᴀʙʟᴇ</blockquote>
+
+<i>ᴘᴏᴡᴇʀᴇᴅ ʙʏ <a href='https://t.me/Zorobotz'>ᴢᴏʀᴏʙᴏᴛs</a></i></b>"""
 
     CLONE_TXT = """<b>🌟 <u>CLONE MODE</u>
 
