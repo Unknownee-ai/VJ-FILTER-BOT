@@ -67,7 +67,6 @@ Clone mode lets you create <b>your own bot</b> that works just like this one —
 <blockquote>👉 sɪᴍᴘʟʏ sᴇɴᴅ <code>/clone</code> ᴀɴᴅ ғᴏʟʟᴏᴡ ᴛʜᴇ ɪɴsᴛʀᴜᴄᴛɪᴏɴs. ɪᴛ's ᴛʜᴀᴛ ᴇᴀsʏ!</blockquote>
 
 <i>⚡ ᴘᴏᴡᴇʀᴇᴅ ʙʏ <a href='https://t.me/Zorobotz'>ᴢᴏʀᴏʙᴏᴛs</a> ⚡</i></b>"""
-👨‍💻 Cᴏᴍᴍᴀɴᴅ : /clone</b>"""
 
     SUBSCRIPTION_TXT = """
 <b>ʀᴇғᴇʀʀᴇ ʏᴏᴜʀ ʟɪɴᴋ ᴛᴏ ʏᴏᴜʀ ғʀɪᴇɴᴅs, ғᴀᴍɪʟʏ, ᴄʜᴀɴɴᴇʟ ᴀɴᴅ ɢʀᴏᴜᴘ ᴛᴏ ɢᴇᴛ ғʀᴇᴇ ᴘʀᴇᴍɪᴜᴍ ғᴏʀ {}
