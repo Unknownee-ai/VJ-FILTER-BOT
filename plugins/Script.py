@@ -16,14 +16,29 @@ class script(object):
 
     ABOUT_TXT = """<b><blockquote>⍟───[ ᴍʏ ᴅᴇᴛᴀɪʟꜱ ]───⍟</blockquote>
     
-‣ ᴍʏ ɴᴀᴍᴇ : <a href=https://t.me/{}>{}</a>
-‣ ᴍʏ ʙᴇsᴛ ғʀɪᴇɴᴅ : <a href='tg://settings'>ᴛʜɪs ᴘᴇʀsᴏɴ</a> 
-‣ ᴅᴇᴠᴇʟᴏᴘᴇʀ : <a href={}>ᴏᴡɴᴇʀ</a> 
-‣ ʟɪʙʀᴀʀʏ : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a> 
-‣ ʟᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>ᴘʏᴛʜᴏɴ 3</a> 
-‣ ᴅᴀᴛᴀ ʙᴀsᴇ : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏ ᴅʙ</a> 
-‣ ʙᴏᴛ sᴇʀᴠᴇʀ : <a href='https://heroku.com'>ʜᴇʀᴏᴋᴜ</a> 
-‣ ʙᴜɪʟᴅ sᴛᴀᴛᴜs : ᴠ2.7.1 [sᴛᴀʙʟᴇ]></b>"""
+╭─────〔 🤖 ɪɴғᴏ 〕─────╮
+│
+├ 🤖 <b>ɴᴀᴍᴇ</b> : <a href=https://t.me/{}>{}</a>
+├ 👑 <b>ᴏᴡɴᴇʀ</b> : <a href={}>ᴏᴡɴᴇʀ</a>
+├ 📚 <b>ʟɪʙʀᴀʀʏ</b> : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a>
+├ 🐍 <b>ʟᴀɴɢᴜᴀɢᴇ</b> : <a href='https://www.python.org/'>ᴘʏᴛʜᴏɴ 3</a>
+├ 🗄️ <b>ᴅᴀᴛᴀʙᴀsᴇ</b> : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏᴅʙ</a>
+├ ⚡ <b>sᴛᴀᴛᴜs</b> : ᴠ2.7.1 [sᴛᴀʙʟᴇ]
+╰─────〔 🚀 sᴘᴇᴇᴅ 〕─────╯
+
+<blockquote>💡 <b>ᴡʜᴀᴛ ɪ ᴄᴀɴ ᴅᴏ</b>
+› 🔍 ɪɴsᴛᴀɴᴛ ғɪʟᴇ sᴇᴀʀᴄʜ
+› 📥 ғᴀsᴛ ᴅᴇʟɪᴠᴇʀʏ
+› 🛡️ sᴇᴄᴜʀᴇ & ʀᴇʟɪᴀʙʟᴇ
+› 🎬 ᴜɴʟɪᴍɪᴛᴇᴅ ᴍᴏᴠɪᴇs & sᴇʀɪᴇs</blockquote>
+
+━━━━━━━━━━━━━━━━━━━━
+🌟 <b>ᴊᴏɪɴ ᴜs</b> 🌟
+› <a href='https://t.me/Zorobotz'>ᴜᴘᴅᴀᴛᴇ ᴄʜᴀɴɴᴇʟ</a>
+› <a href='https://t.me/Zorobotz'>sᴜᴘᴘᴏʀᴛ ɢʀᴏᴜᴘ</a>
+━━━━━━━━━━━━━━━━━━━━
+
+<i>⚡ ᴘᴏᴡᴇʀᴇᴅ ʙʏ <a href='https://t.me/Zorobotz'>ᴢᴏʀᴏʙᴏᴛs</a> ⚡</i></b>"""
 
     CLONE_ABOUT_TXT = """<b><blockquote>⍟───[ ᴍʏ ᴀʙᴏᴜᴛ ]───⍟</blockquote>
     
@@ -35,12 +50,23 @@ class script(object):
 ‣ ᴅᴀᴛᴀ ʙᴀsᴇ : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏ ᴅʙ</a> 
 ‣ ʙᴜɪʟᴅ sᴛᴀᴛᴜs : ᴠ2.7.1 [sᴛᴀʙʟᴇ]></b>"""
 
-    CLONE_TXT = """<b>🌟 <u>CLONE MODE</u>
+      CLONE_TXT = """<b><blockquote>🌟 ───[ ᴄʟᴏɴᴇ ᴍᴏᴅᴇ ]─── 🌟</blockquote>
 
-- Yᴏᴜ Cʀᴇᴀᴛᴇ Yᴏᴜʀ Oᴡɴ Cʟᴏɴᴇ Bᴏᴛ Bʏ /clone Cᴏᴍᴍᴀɴᴅ 
-- Yᴏᴜ Cᴀɴ Bʀᴏᴀᴅᴄᴀsᴛ Iɴ Yᴏᴜʀ Cʟᴏɴᴇ Bᴏᴛs
-- Aɴᴅ Mɪʟʟɪᴏɴ Oғ Fɪʟᴇs Iɴᴅᴇx Aʟʀᴇᴀᴅʏ Nᴏ Nᴇᴇᴅ Tᴏ Aᴅᴅ Aɴʏ Fɪʟᴇ
+🤖 <b>ᴡʜᴀᴛ ɪs ᴄʟᴏɴᴇ ᴍᴏᴅᴇ?</b>
 
+Clone mode lets you create <b>your own bot</b> that works just like this one — but with your own name and settings.
+
+╭─────〔 ✨ ʙᴇɴᴇғɪᴛs 〕─────╮
+│
+├ 🎯 <b>ʏᴏᴜʀ ᴏᴡɴ ʙᴏᴛ</b> — ɪᴛ ʟᴏᴏᴋs ʟɪᴋᴇ ʏᴏᴜʀs
+├ 📢 <b>sᴇɴᴅ ᴍᴇssᴀɢᴇs</b> — ᴛᴏ ᴀʟʟ ʏᴏᴜʀ ᴜsᴇʀs
+├ 🗂️ <b>sᴀᴍᴇ ғɪʟᴇs</b> — ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴀᴅᴅ ᴀɢᴀɪɴ
+├ ⚡ <b>ғᴀsᴛ sᴇᴛᴜᴘ</b> — ʀᴇᴀᴅʏ ɪɴ ᴀ ᴍɪɴᴜᴛᴇ
+╰─────〔 📌 ʜᴏᴡ ᴛᴏ sᴛᴀʀᴛ 〕─────╯
+
+<blockquote>👉 sɪᴍᴘʟʏ sᴇɴᴅ <code>/clone</code> ᴀɴᴅ ғᴏʟʟᴏᴡ ᴛʜᴇ ɪɴsᴛʀᴜᴄᴛɪᴏɴs. ɪᴛ's ᴛʜᴀᴛ ᴇᴀsʏ!</blockquote>
+
+<i>⚡ ᴘᴏᴡᴇʀᴇᴅ ʙʏ <a href='https://t.me/Zorobotz'>ᴢᴏʀᴏʙᴏᴛs</a> ⚡</i></b>"""
 👨‍💻 Cᴏᴍᴍᴀɴᴅ : /clone</b>"""
 
     SUBSCRIPTION_TXT = """
