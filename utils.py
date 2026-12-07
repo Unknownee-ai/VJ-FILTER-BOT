@@ -694,14 +694,14 @@ async def get_cap(settings, remaining_seconds, files, query, total_results, sear
                     url=imdb['url'],
                     **locals()
                 )
-                            cap += f"\n\n<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
+            cap += f"\n\n<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
             for file in files:
                 cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
         else:
             cap = f"<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
             for file in files:
                 cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
-else:
+        else:
     cap = f"<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
     for file in files:
         cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
