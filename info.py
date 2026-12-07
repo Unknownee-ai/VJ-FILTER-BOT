@@ -198,6 +198,13 @@ else:
     FILE_DB_URI = F_DB_URI        # This Db Is For File Data Store
     SEC_FILE_DB_URI = S_DB_URI    # This Db is for File Data Store When First Db Is Going To Be Full.
 
+    # Theatre Bot (Decoy) Config
+SECOND_BOT_TOKEN = environ.get('SECOND_BOT_TOKEN', '')
+SECOND_BOT_USERNAME = environ.get('SECOND_BOT_USERNAME', 'GrandAutoFilter_Theatrebot')
+THEATRE_CHANNEL = int(environ.get('THEATRE_CHANNEL', '0'))
+THEATRE_DB_URI = environ.get('THEATRE_DB_URI', '')
+THEATRE_DB_NAME = environ.get('THEATRE_DB_NAME', 'theatre_prints')
+
 
 # Don't Remove Credit @VJ_Bots
 # Subscribe YouTube Channel For Amazing Bot @Tech_VJ
