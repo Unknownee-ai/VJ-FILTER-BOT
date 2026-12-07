@@ -694,21 +694,18 @@ async def get_cap(settings, remaining_seconds, files, query, total_results, sear
                     url=imdb['url'],
                     **locals()
                 )
-                cap+="<b>\n\n<u>🍿 Your Movie Files 👇</u></b>\n\n"
-                for file in files:
-                    cap += f"<b>📁 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>[{get_size(file['file_size'])}] {' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}\n\n</a></b>"
-            else:
-                cap = f"<b>Tʜᴇ Rᴇꜱᴜʟᴛꜱ Fᴏʀ ☞ {search}\n\nRᴇǫᴜᴇsᴛᴇᴅ Bʏ ☞ {query.from_user.mention}\n\nʀᴇsᴜʟᴛ sʜᴏᴡ ɪɴ ☞ {remaining_seconds} sᴇᴄᴏɴᴅs\n\nᴘᴏᴡᴇʀᴇᴅ ʙʏ ☞ : {query.message.chat.title}\n\n⚠️ ᴀꜰᴛᴇʀ 5 ᴍɪɴᴜᴛᴇꜱ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪʟʟ ʙᴇ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀʟʟʏ ᴅᴇʟᴇᴛᴇᴅ 🗑️\n\n</b>"
-                cap+="<b><u>🍿 Your Movie Files 👇</u></b>\n\n"
-                for file in files:
-                    cap += f"<b>📁 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>[{get_size(file['file_size'])}] {' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}\n\n</a></b>"
-    else:
-        cap = f"<b>Tʜᴇ Rᴇꜱᴜʟᴛꜱ Fᴏʀ ☞ {search}\n\nRᴇǫᴜᴇsᴛᴇᴅ Bʏ ☞ {query.from_user.mention}\n\nʀᴇsᴜʟᴛ sʜᴏᴡ ɪɴ ☞ {remaining_seconds} sᴇᴄᴏɴᴅs\n\nᴘᴏᴡᴇʀᴇᴅ ʙʏ ☞ : {query.message.chat.title} \n\n⚠️ ᴀꜰᴛᴇʀ 5 ᴍɪɴᴜᴛᴇꜱ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪʟʟ ʙᴇ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀʟʟʏ ᴅᴇʟᴇᴛᴇᴅ 🗑️\n\n</b>"
-        cap+="<b><u>🍿 Your Movie Files 👇</u></b>\n\n"
-        for file in files:
-            cap += f"<b>📁 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>[{get_size(file['file_size'])}] {' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}\n\n</a></b>"
-    return cap
-
+                            cap += f"\n\n<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
+            for file in files:
+                cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
+        else:
+            cap = f"<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
+            for file in files:
+                cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
+else:
+    cap = f"<b>🔥 𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝗳𝗼𝗿: <code>{search}</code></b>\n\n<b>📂 𝗧𝗼𝘁𝗮𝗹 𝗙𝗶𝗹𝗲𝘀:</b> {total_results}\n\n<b>📺 𝗔𝘀𝗸𝗲𝗱 𝗯𝘆:</b> {query.from_user.mention}\n\n<b>⏰ 𝗧𝗶𝗺𝗲:</b> {remaining_seconds}s\n\n"
+    for file in files:
+        cap += f"<b>📄 <a href='https://telegram.me/{temp.U_NAME}?start=files_{file['file_id']}'>{' '.join(filter(lambda x: not x.startswith('[') and not x.startswith('@') and not x.startswith('www.'), file['file_name'].split()))}</a>\n📦 {get_size(file['file_size'])}\n\n</b>"
+return cap
 
 async def get_seconds(time_string):
     def extract_value_and_unit(ts):
