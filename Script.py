@@ -32,7 +32,7 @@ class script(object):
 ╭─────〔 🤖 ɪɴғᴏ 〕─────╮
 │
 ├ 🤖 <b>ɴᴀᴍᴇ</b> : <a href=https://t.me/{}>{}</a>
-├ 👑 <b>ᴏᴡɴᴇʀ</b> : <a href={}>ᴏᴡɴᴇʀ</a>
+├ 👑 <b>ᴏᴡɴᴇʀ</b> : <a href="{}">ᴍᴏɴᴋᴇʏ ᴅ ʟᴜғғʏ</a>
 ├ 📚 <b>ʟɪʙʀᴀʀʏ</b> : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a>
 ├ 🐍 <b>ʟᴀɴɢᴜᴀɢᴇ</b> : <a href='https://www.python.org/'>ᴘʏᴛʜᴏɴ 3</a>
 ├ 🗄️ <b>ᴅᴀᴛᴀʙᴀsᴇ</b> : <a href='https://www.mongodb.com/'>ᴍᴏɴɢᴏᴅʙ</a>
