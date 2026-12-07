@@ -14,7 +14,7 @@ class script(object):
 
 ⚡ ᴘᴏᴡᴇʀᴇᴅ ʙʏ <a href='https://t.me/Zorobotz'>ᴢᴏʀᴏʙᴏᴛs</a></b>"""
     
-        CLONE_START_TXT = """<b>👋 ʜᴇʟʟᴏ {}, ɪ'ᴍ <a href=https://t.me/{}>{}</a>
+   CLONE_START_TXT = """<b>👋 ʜᴇʟʟᴏ {}, ɪ'ᴍ <a href=https://t.me/{}>{}</a>
 
 🔍 ᴛʏᴘᴇ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ꜱᴇʀɪᴇꜱ ɴᴀᴍᴇ ᴛᴏ ɢᴇᴛ ᴅᴏᴡɴʟᴏᴀᴅᴀʙʟᴇ ꜰɪʟᴇꜱ.
 
